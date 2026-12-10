@@ -30,7 +30,11 @@ tanpa newline di akhir.
 ## Cek duplikasi
 
 Pencarian exact-phrase terhadap teks final: **0 hasil** — tidak ada
-duplikat yang ditemukan.
+duplikat yang ditemukan. Batasan: bounty ini blind rounds — endpoint
+leaderboard mengembalikan `entries: []` + `metrics_withheld: true`
+(cek API 10 Des 17:36 WIB), jadi grep teks artefak di lapangan TIDAK
+BISA dilakukan; yang dipakai: exact-phrase web 0 hasil (FASE 1 +
+ChatGPT-2).
 
 ## Gate
 
@@ -60,5 +64,7 @@ duplikat yang ditemukan.
 - "Sauvage" adalah merek dagang (Dior) — resep ini adalah rekonstruksi
   DIY dengan nama generik fresh-spice; risiko penjurian atas penamaan
   merek dicatat, bukan dihilangkan, karena teks sudah FINAL LOCK.
-- Belum di-push dan belum di-submit — push + bundle + submit diurus parent
-  setelah verifikasi.
+- Push GitHub selesai 10 Des 17:30 WIB (commit
+  90f4cdadf42e0dbc3e9837e743e1236531f25208); BUKTI-SUBMIT.md ini
+  diperbarui dengan catatan blind-round lalu di-upload ulang — bundle +
+  submit diurus parent setelah verifikasi.
